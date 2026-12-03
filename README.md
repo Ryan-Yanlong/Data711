@@ -39,4 +39,3 @@ The original export had 398,793 rows, 34 columns, and a file size of 127,439,947
 - [CDC U.S. Chronic Disease Indicators dataset](https://data.cdc.gov/d/hksd-2xuw)
 - [CDC indicator definitions](https://www.cdc.gov/cdi/indicator-definitions/)
 - [U.S. Census Bureau regions and divisions](https://www2.census.gov/geo/pdfs/maps-data/maps/reference/us_regdiv.pdf)
-# Data711
